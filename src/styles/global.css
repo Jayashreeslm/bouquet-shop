@@ -1,0 +1,74 @@
+:root {
+  --ff-cream: #FFF9F2;
+  --ff-pale-pink: #F4DCE1;
+  --ff-rose-pink: #D98C9B;
+  --ff-burgundy: #642E3A;
+  --ff-sage: #87977A;
+  --ff-ink: #292522;
+  --ff-muted: #6C625B;
+  --ff-hairline: rgba(41, 37, 34, 0.1);
+}
+
+html {
+  background-color: var(--ff-cream);
+  color: var(--ff-ink);
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  scroll-behavior: auto;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--ff-cream);
+  color: var(--ff-ink);
+  overflow-x: clip;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-serif-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Custom subtle scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--ff-cream);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(100, 46, 58, 0.22);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(100, 46, 58, 0.42);
+}
+
+/* Lenis recommended styling */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: clip;
+}

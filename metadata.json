@@ -1,0 +1,6 @@
+{
+  "name": "Fresh Flowers",
+  "description": "Luxury floral boutique crafting bespoke hand-tied bouquets, seasonal arrangements, and botanical experiences.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
